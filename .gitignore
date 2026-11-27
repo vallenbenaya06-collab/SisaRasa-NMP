@@ -1,0 +1,20 @@
+# Gradle & Android Studio build artifacts
+.gradle/
+**/.gradle/
+build/
+**/build/
+.idea/
+**/.idea/
+*.iml
+local.properties
+**/local.properties
+.kotlin/
+**/.kotlin/
+captures/
+.navigation/
+output.json
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db
