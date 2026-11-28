@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Calm Minimalist Emerald (60-30-10) Palette -->
+    <color name="md_theme_light_primary">#126E5D</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#E5F3EF</color>
+    <color name="md_theme_light_onPrimaryContainer">#0B3F36</color>
+
+    <color name="md_theme_light_secondary">#126E5D</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#E5F3EF</color>
+    <color name="md_theme_light_onSecondaryContainer">#0D4E42</color>
+
+    <color name="md_theme_light_tertiary">#2B7A9B</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#E7F3F7</color>
+    <color name="md_theme_light_onTertiaryContainer">#103F52</color>
+
+    <color name="md_theme_light_background">#F6F8F7</color>
+    <color name="md_theme_light_onBackground">#182220</color>
+    <color name="md_theme_light_surface">#FFFFFF</color>
+    <color name="md_theme_light_onSurface">#182220</color>
+    <color name="md_theme_light_surfaceVariant">#F0F4F2</color>
+    <color name="md_theme_light_onSurfaceVariant">#5C6B68</color>
+    <color name="md_theme_light_outline">#D2DBD8</color>
+
+    <!-- Dark Theme Tokens -->
+    <color name="md_theme_dark_primary">#52C7AB</color>
+    <color name="md_theme_dark_onPrimary">#062B23</color>
+    <color name="md_theme_dark_primaryContainer">#173832</color>
+    <color name="md_theme_dark_onPrimaryContainer">#CBEFE5</color>
+
+    <color name="md_theme_dark_secondary">#E3BE86</color>
+    <color name="md_theme_dark_onSecondary">#35230A</color>
+    <color name="md_theme_dark_secondaryContainer">#1A3B35</color>
+    <color name="md_theme_dark_onSecondaryContainer">#CBEFE5</color>
+
+    <color name="md_theme_dark_background">#0E1413</color>
+    <color name="md_theme_dark_onBackground">#ECF2F0</color>
+    <color name="md_theme_dark_surface">#161F1E</color>
+    <color name="md_theme_dark_onSurface">#ECF2F0</color>
+    <color name="md_theme_dark_surfaceVariant">#1F2B29</color>
+    <color name="md_theme_dark_onSurfaceVariant">#9EAEA9</color>
+    <color name="md_theme_dark_outline">#324340</color>
+
+    <!-- Hero & Semantic Status Tokens -->
+    <color name="sr_hero_forest">#126E5D</color>
+    <color name="sr_hero_progress">#9CE6D4</color>
+    <color name="sr_warm_sand_bg">#F4EFE4</color>
+    <color name="sr_warm_sand_text">#8A5E24</color>
+    <color name="sr_ticket_stroke">#126E5D</color>
+
+    <color name="sr_discount_badge_bg">#B83B45</color>
+    <color name="sr_discount_red">#C2414B</color>
+    <color name="sr_discount_bg">#FDECEE</color>
+    <color name="sr_available_green">#126E5D</color>
+    <color name="sr_available_bg">#E5F3EF</color>
+    <color name="sr_urgent_amber">#9E5819</color>
+    <color name="sr_urgent_bg">#F9EFE5</color>
+    <color name="sr_info_blue">#206887</color>
+    <color name="sr_info_bg">#E7F3F7</color>
+    <color name="sr_muted_gray">#60706D</color>
+    <color name="sr_divider">#E4EAE8</color>
+    <color name="sr_accent_on_container">#0E5A4C</color>
+    <color name="sr_tgtg_dark_teal">#0D5649</color>
+    <color name="sr_tgtg_star_green">#2A8C6A</color>
+    <color name="sr_tgtg_cream">#F0F4F2</color>
+    <color name="sr_pill_white_bg">#FFFFFF</color>
+    <color name="sr_pill_white_text">#182220</color>
+    <color name="sr_logo_bg">#0A6448</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="sr_star_amber">#FBBF24</color>
+</resources>

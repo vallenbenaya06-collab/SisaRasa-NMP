@@ -1,0 +1,292 @@
+<resources>
+    <string name="app_name">SisaRasa</string>
+    <string name="app_tagline">Selamatkan Pangan Surplus, Hemat Setiap Hari</string>
+    <string name="drawer_open">Buka menu navigasi</string>
+    <string name="drawer_close">Tutup menu navigasi</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_orders">Tiket Saya</string>
+    <string name="nav_impact">Eco-Impact</string>
+    <string name="food_safety_info">Semua mitra SisaRasa wajib menjamin paket merupakan surplus produksi segar hari ini yang higienis dan belum pernah disajikan ke meja tamu.</string>
+
+    <!-- activity_add_rescue_bag -->
+    <string name="tambah_paket_surplus_baru">Tambah Paket Surplus Baru</string>
+    <string name="preview_foto_paket">Preview Foto Paket</string>
+    <string name="ambil_foto_batch_makanan_preview">Ambil Foto Batch Makanan (Preview)</string>
+    <string name="nama_rescue_bag">Nama Rescue Bag</string>
+    <string name="deskripsi_perkiraan_isi_paket">Deskripsi Perkiraan Isi Paket</string>
+    <string name="nilai_asli_rp">Nilai Asli (Rp)</string>
+    <string name="harga_rescue_rp">Harga Rescue (Rp)</string>
+    <string name="kuota_porsi">Kuota Porsi</string>
+    <string name="text_4">4</string>
+    <string name="alergen_mis_susu_gluten">Alergen (mis: Susu, Gluten)</string>
+    <string name="gluten_susu">Gluten, Susu</string>
+    <string name="jam_produksi">Jam Produksi</string>
+    <string name="dipanggang_15_30_wib">Dipanggang 15:30 WIB</string>
+    <string name="baik_dikonsumsi_s_d">Baik Dikonsumsi s/d</string>
+    <string name="besok_10_00_wib">Besok 10:00 WIB</string>
+    <string name="jendela_jam_pickup">Jendela Jam Pickup</string>
+    <string name="perkiraan_berat_paket">Perkiraan Berat Paket</string>
+    <string name="text_0_4_kg">0.4 kg</string>
+    <string name="text_0_6_kg">0.6 kg</string>
+    <string name="text_1_0_kg">1.0 kg</string>
+    <string name="url_foto_produk_opsional">URL Foto Produk (Opsional)</string>
+    <string name="https_images_unsplash_com_photo">https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&amp;auto=format&amp;fit=crop</string>
+    <string name="makanan_higienis_belum_pernah_disajikan">Makanan higienis, belum pernah disajikan ke meja tamu, &amp; layak konsumsi.</string>
+    <string name="publikasikan_rescue_bag">Publikasikan Rescue Bag</string>
+
+    <!-- activity_login -->
+    <string name="logo_sisarasa">Logo SisaRasa</string>
+    <string name="masuk_ke_sisarasa">Masuk ke SisaRasa</string>
+    <string name="selamatkan_pangan_surplus_berkualitas_hemat" formatted="false">Selamatkan pangan surplus berkualitas hemat s/d 65% di Surabaya &amp; Sidoarjo</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="masuk_sekarang">Masuk Sekarang</string>
+    <string name="belum_punya_akun_daftar_sebagai">Belum punya akun? Daftar sebagai Pembeli</string>
+    <string name="isi_cepat_akun_demo_presentasi">Isi Cepat Akun Demo Presentasi:</string>
+    <string name="demo_pembeli_budi">Demo UBAYA</string>
+    <string name="demo_pembeli_unair">Demo UNAIR</string>
+    <string name="demo_mitra_toko">Demo Mitra</string>
+    <string name="pengaturan_url_server_api">Pengaturan URL Server API</string>
+    <string name="hint_url_server_api">http://10.0.2.2/sisarasa_api/</string>
+
+    <!-- activity_merchant_dashboard -->
+    <string name="dashboard_mitra_toko">Dashboard Mitra Toko</string>
+    <string name="omzet_diselamatkan">Omzet Diselamatkan</string>
+    <string name="rp_0">Rp 0</string>
+    <string name="pangan_antrean">Pangan &amp; Antrean</string>
+    <string name="text_0_kg_0_pending">0 kg • 0 Pending</string>
+    <string name="kelola_kuota_rescue_bag_malam">Kelola Kuota Rescue Bag Malam Ini</string>
+    <string name="verifikasi_pin_pickup_pembeli">Verifikasi PIN Pickup Pembeli</string>
+    <string name="belum_ada_tiket_reservasi_masuk">Belum ada tiket reservasi masuk.</string>
+    <string name="tambah_paket_surplus">Tambah Paket Surplus</string>
+
+    <!-- activity_merchant_detail -->
+    <string name="cover_mitra">Cover Mitra</string>
+    <string name="bakery_pastry_tenggilis_mejoyo_surabaya">Bakery &amp; Pastry • Tenggilis Mejoyo, Surabaya Timur • ★ 4.9</string>
+    <string name="jl_raya_tenggilis_mejoyo_no">Jl. Raya Tenggilis Mejoyo No. 48</string>
+    <string name="rute">Rute</string>
+    <string name="telepon">Telepon</string>
+    <string name="bagikan">Bagikan</string>
+    <string name="rescue_bag">Rescue Bag</string>
+    <string name="info_food_safety">Info &amp; Food Safety</string>
+
+    <!-- activity_register -->
+    <string name="daftar_akun_sisarasa">Daftar Akun SisaRasa</string>
+    <string name="gabung_jadi_food_hero_surabaya">Gabung jadi Food Hero Surabaya &amp; mulai selamatkan makanan surplus!</string>
+    <string name="nama_lengkap">Nama Lengkap</string>
+    <string name="nomor_whatsapp_aktif">Nomor WhatsApp Aktif</string>
+    <string name="password_min_6_karakter">Password (min. 6 karakter)</string>
+    <string name="konfirmasi_password">Konfirmasi Password</string>
+    <string name="saya_berkomitmen_mengambil_pesanan_sesuai">Saya berkomitmen mengambil pesanan sesuai jadwal pickup agar makanan tidak terbuang.</string>
+    <string name="buat_akun_sekarang">Buat Akun Sekarang</string>
+    <string name="sudah_punya_akun_kembali_ke">Sudah punya akun? Kembali ke Login</string>
+
+    <!-- activity_reserve_bag -->
+    <string name="klaim_rescue_bag">Klaim Rescue Bag</string>
+    <string name="maison_tenggilis_artisan_bakery">Maison Tenggilis Artisan Bakery</string>
+    <string name="paket_roti_croissant_malam">Paket Roti &amp; Croissant Malam</string>
+    <string name="jaminan_nilai_produk_min_rp">Jaminan nilai produk min. Rp 52.000 • Sisa kuota: 5</string>
+    <string name="dipanggang_15_00_wib_baik">Dipanggang 15:00 WIB • Baik s/d Besok 10:00 WIB</string>
+    <string name="jumlah_paket">Jumlah Paket</string>
+    <string name="simbol">-</string>
+    <string name="text_1">1</string>
+    <string name="simbol_2">+</string>
+    <string name="estimasi_jam_kedatangan_pickup">Estimasi Jam Kedatangan Pickup</string>
+    <string name="metode_pembayaran">Metode Pembayaran</string>
+    <string name="qris_simulasi_belum_ada_pembayaran">QRIS (Simulasi, belum ada pembayaran di aplikasi)</string>
+    <string name="bayar_tunai_di_kasir_saat">Bayar Tunai di Kasir saat pickup</string>
+    <string name="saya_bawa_kotak_makan_tumbler">Saya bawa kotak makan / tumbler sendiri (BYOC — Hemat ekstra Rp 2.000/porsi)</string>
+    <string name="saya_siap_mengambil_sendiri_di">Saya siap mengambil sendiri di toko sebelum batas jam pickup.</string>
+    <string name="catatan_alergi_pesan_untuk_kasir">Catatan Alergi / Pesan Kasir (Opsional)</string>
+    <string name="total_bayar_rp_18_000">Total Bayar: Rp 18.000</string>
+    <string name="kamu_hemat_rp_34_000">Kamu hemat Rp 34.000 &amp; selamatkan 0.55 kg pangan!</string>
+    <string name="kunci_rescue_bag_sekarang">Kunci Rescue Bag Sekarang</string>
+
+    <!-- activity_splash -->
+    <string name="surabaya_sidoarjo_surplus_food_rescue">Surabaya &amp; Sidoarjo Surplus Food Rescue</string>
+
+    <!-- card_merchant -->
+    <string name="foto_mitra_kuliner">Foto Mitra Kuliner</string>
+    <string name="hemat_65" formatted="false">Hemat 65%</string>
+    <string name="sisa_8_porsi">Sisa 8 Porsi</string>
+    <string name="bakery_pastry_tenggilis_mejoyo_surabaya_2">Bakery &amp; Pastry • Tenggilis Mejoyo, Surabaya Timur</string>
+    <string name="halal">Halal</string>
+    <string name="byoc_rp_2rb">BYOC -Rp 2rb</string>
+    <string name="tutup_21_30_wib_4">Tutup 21:30 WIB • ★ 4.9</string>
+    <string name="rating_4_9">★ 4.9</string>
+    <string name="paket_roti_croissant_malam_surprise">Paket: Roti &amp; Croissant Malam, Surprise Sweet Pastry Box</string>
+    <string name="mulai_rp_18_000">Mulai Rp 18.000</string>
+    <string name="lihat_paket">Lihat Paket</string>
+
+    <!-- card_merchant_bag_manage -->
+    <string name="rp_18_000_19_30">Rp 18.000 • 19:30 - 21:20 WIB</string>
+    <string name="text_5">5</string>
+    <string name="simpan">Simpan</string>
+
+    <!-- card_merchant_order -->
+    <string name="pin_sr_7721">PIN: SR-7721</string>
+    <string name="reserved">RESERVED</string>
+    <string name="budi_santoso_081234567890">Iori (081234567890)</string>
+    <string name="text_1x_paket_roti_croissant_malam">1x Paket Roti &amp; Croissant Malam • Rp 16.000</string>
+    <string name="eta_20_30_wib_byoc">ETA: 20:30 WIB • BYOC: Ya • Catatan: -</string>
+    <string name="tolak">Tolak</string>
+    <string name="verifikasi_pickup">Verifikasi Pickup</string>
+
+    <!-- card_rescue_bag -->
+    <string name="foto_rescue_bag">Foto Rescue Bag</string>
+    <string name="text_65" formatted="false">-65%</string>
+    <string name="berisi_3_4_item_pilihan">Berisi 3-4 item pilihan baker.</string>
+    <string name="dipanggang_15_00_baik_s">Dipanggang 15:00 • Baik s/d Besok 10:00</string>
+    <string name="alergen_gluten_susu_telur">Alergen: Gluten, Susu, Telur</string>
+    <string name="rp_18_000">Rp 18.000</string>
+    <string name="rp_52_000">Rp 52.000</string>
+    <string name="ambil_19_30_21_20">Ambil 19:30 - 21:20 WIB • Sisa 5 paket</string>
+    <string name="klaim">Klaim</string>
+
+    <!-- card_reservation -->
+    <string name="ambil_20_30_wib">Ambil: 20:30 WIB</string>
+    <string name="text_1x_paket_roti_croissant_malam_2">1x Paket Roti &amp; Croissant Malam (0.55 kg)</string>
+    <string name="pin_pickup_toko">PIN PICKUP TOKO</string>
+    <string name="sr_7721">SR-7721</string>
+    <string name="rp_16_000">Rp 16.000</string>
+    <string name="hemat_rp_36_000">Hemat Rp 36.000</string>
+    <string name="qris_simulasi_bawa_wadah_sendiri">QRIS (Simulasi) • Bawa Wadah Sendiri (BYOC)</string>
+    <string name="batalkan">Batalkan</string>
+
+    <!-- drawer_header -->
+    <string name="food_hero">Food Hero</string>
+    <string name="drawer_tagline">Selamatkan makanan, hemat bersama</string>
+
+    <!-- fragment_eco_impact -->
+    <string name="budi_santoso">Iori</string>
+    <string name="budi_ubaya_ac_id_surabaya">iori@ubaya.ac.id • Surabaya Food Hero</string>
+    <string name="level_penjaga_pangan_surabaya_3">Level: Penjaga Pangan Surabaya (3 / 10 Porsi)</string>
+    <string name="jejak_eco_impact_kamu_sdgs">Jejak Eco-Impact Kamu (SDGs 12)</string>
+    <string name="text_3_porsi">3 Porsi</string>
+    <string name="pangan_diselamatkan">Pangan Diselamatkan</string>
+    <string name="text_2_10_kg">2.10 kg</string>
+    <string name="berat_surplus_dicegah">Berat Surplus Dicegah</string>
+    <string name="text_5_25_kg">5.25 kg</string>
+    <string name="emisi_co2e_dicegah">Emisi CO2e Dicegah</string>
+    <string name="text_2_wadah">2 Wadah</string>
+    <string name="plastik_dicegah_byoc">Plastik Dicegah (BYOC)</string>
+    <string name="total_penghematan_belanja_panganmu">Total Penghematan Belanja Panganmu</string>
+    <string name="rp_108_000">Rp 108.000</string>
+    <string name="bagikan_jejak_kebaikan_ke_teman">Bagikan Jejak Kebaikan ke Teman</string>
+    <string name="keluar_dari_akun">Keluar dari Akun</string>
+
+    <!-- fragment_explore -->
+    <string name="cari_roti_bento_hotel_atau">Cari roti, bento, hotel, atau daerah...</string>
+    <string name="ada_stok">Ada Stok</string>
+    <string name="bawa_wadah">Bawa Wadah</string>
+    <string name="terapkan_filter">Terapkan Filter</string>
+    <string name="reset">Reset</string>
+    <string name="memuat_mitra_surplus_surabaya_sidoarjo">Memuat mitra surplus Surabaya &amp; Sidoarjo...</string>
+    <string name="tidak_ada_mitra_yang_sesuai">Tidak ada mitra yang sesuai filter atau server API belum aktif.</string>
+    <string name="ikon_status_eco_impact">Ikon Eco-Impact</string>
+    <string name="ikon_tas_kosong">Ikon tas surplus kosong</string>
+    <string name="muat_ulang">Muat Ulang</string>
+    <string name="atur_url_api">Atur URL API</string>
+
+    <!-- fragment_merchant_bags -->
+    <string name="belum_ada_rescue_bag_yang">Belum ada Rescue Bag yang tersedia saat ini.</string>
+
+    <!-- fragment_merchant_info -->
+    <string name="komitmen_penyelamatan_pangan_mitra">Komitmen Penyelamatan Pangan Mitra</string>
+    <string name="cerita_mitra">Cerita mitra...</string>
+    <string name="standar_food_safety_byoc">Standar Food Safety &amp; BYOC</string>
+    <string name="surplus_produksi_segar_hari_ini">✓ Surplus produksi segar hari ini\n✓ Belum pernah disajikan ke meja tamu\n✓ Disimpan di display/chiller higienis</string>
+    <string name="alamat_jam_operasional">Alamat &amp; Jam Operasional</string>
+    <string name="tutup_toko_21_30_wib">Tutup toko: 21:30 WIB • Telepon: 081234567801</string>
+
+    <!-- fragment_my_orders -->
+    <string name="semua">Semua</string>
+    <string name="aktif_pickup">Aktif (Pickup)</string>
+    <string name="selesai">Selesai</string>
+    <string name="belum_ada_tiket_klaim_rescue">Belum ada tiket klaim Rescue Bag. Yuk selamatkan makanan surplus pertamamu!</string>
+
+    <!-- drawer_menu -->
+    <string name="explore_rescue_bag">Explore Rescue Bag</string>
+    <string name="tiket_klaim_saya">Tiket Klaim Saya</string>
+    <string name="jejak_eco_impact">Jejak Eco-Impact</string>
+    <string name="pengaturan_informasi">Pengaturan &amp; Informasi</string>
+    <string name="standar_keamanan_pangan">Standar Keamanan Pangan</string>
+    <string name="keluar_akun">Keluar Akun</string>
+
+    <!-- toolbar_main_menu -->
+    <string name="refresh_data">Refresh Data</string>
+    <string name="jaminan_food_safety">Jaminan Food Safety</string>
+
+    <!-- toolbar_merchant_menu -->
+    <string name="refresh">Refresh</string>
+    <string name="url_server_api">URL Server API</string>
+    <string name="logout">Logout</string>
+
+    <!-- filter_explore_toggle -->
+    <string name="filter_pencarian">Filter</string>
+    <string name="tutup_filter">Tutup</string>
+
+    <!-- rescue_bag_detail -->
+    <string name="lihat_detail_paket">Lihat isi &amp; alergen ›</string>
+    <string name="detail_rescue_bag">Detail Rescue Bag</string>
+    <string name="perkiraan_isi_paket">Perkiraan Isi Paket</string>
+    <string name="keamanan_pangan_alergen">Keamanan Pangan &amp; Alergen</string>
+    <string name="klaim_paket_ini">Klaim Paket Ini</string>
+    <string name="stok_habis">Stok Habis</string>
+
+    <!-- add_rescue_bag_sections -->
+    <string name="section_foto_info_paket">Foto &amp; Info Paket</string>
+    <string name="section_harga_kuota">Harga, Diskon &amp; Kuota</string>
+    <string name="section_jadwal_food_safety">Jadwal Pickup &amp; Food Safety</string>
+    <string name="diskon_50">Diskon 50%</string>
+    <string name="diskon_60">Diskon 60%</string>
+    <string name="preview_diskon_default">Hemat 60% • Potongan Rp 30.000</string>
+    <string name="cari_rescue_bag">Cari Rescue Bag</string>
+    <string name="edit_paket">Edit Paket</string>
+    <string name="hapus">Hapus</string>
+    <string name="pilih_foto_cepat">Pilih Foto Cepat (atau isi URL di bawah)</string>
+
+    <!-- eco_impact_interactive -->
+    <string name="hint_tap_level_hero">Lihat Rincian Eco-Impact ›</string>
+    <string name="hint_tap_kartu_dampak">Ketuk tiap kartu untuk lihat detail &amp; cara hitung dampak</string>
+
+    <!-- dialog_claim_success -->
+    <string name="dialog_klaim_sukses_title">Rescue Bag Berhasil Dikunci!</string>
+    <string name="dialog_label_total_bayar">Total Bayar</string>
+    <string name="dialog_label_estimasi_ambil">Estimasi Ambil</string>
+    <string name="dialog_lihat_tiket_saya">Lihat Tiket Saya</string>
+
+    <!-- eco_impact_detail -->
+    <string name="rincian_eco_impact">Rincian Eco-Impact</string>
+    <string name="jenjang_level_food_hero">Jenjang Level Food Hero</string>
+    <string name="tier_pemula">Penjaga Pangan Pemula</string>
+    <string name="tier_pemula_req">0–4 porsi</string>
+    <string name="tier_andal">Penyelamat Pangan Andal</string>
+    <string name="tier_andal_req">5–9 porsi</string>
+    <string name="tier_duta">Duta Zero-Waste Surabaya</string>
+    <string name="tier_duta_req">10+ porsi</string>
+    <string name="rumus_dampak_sdgs">Ringkasan Dampak SDGs 12</string>
+    <string name="bagikan_sertifikat_dampak">Bagikan Sertifikat Dampak</string>
+    <string name="prefix_rp">"Rp "</string>
+
+    <!-- explore_quick_filter_and_sort -->
+    <string name="chip_semua">Semua</string>
+    <string name="chip_bakery">Bakery</string>
+    <string name="chip_hotel">Hotel Buffet</string>
+    <string name="chip_rice_bowl">Rice Bowl</string>
+    <string name="chip_katering">Katering</string>
+    <string name="chip_coffee">Coffee</string>
+    <string name="urutkan_daftar">Urutkan:</string>
+    <string name="sort_rekomendasi">Default</string>
+    <string name="sort_termurah">Termurah</string>
+    <string name="sort_diskon">Diskon</string>
+    <string name="sort_rating">Rating</string>
+    <string name="favorit_kampus">★ Favorit</string>
+    <string name="klaim_lagi">Klaim Lagi</string>
+    <string name="label_jam_tutup">Tutup</string>
+    <string name="label_wadah_byoc">Wadah BYOC</string>
+    <string name="label_status_halal">Status</string>
+    <string name="server_url_petunjuk">Emulator: http://10.0.2.2/sisarasa_api/\nHP Asli (Wi-Fi sama): http://IP_LAPTOP/sisarasa_api/</string>
+    <string name="reset_default">Reset Default</string>
+    <string name="batal">Batal</string>
+</resources>

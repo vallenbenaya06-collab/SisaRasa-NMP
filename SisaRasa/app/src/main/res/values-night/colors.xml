@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nilai mode gelap untuk warna yang dipakai langsung di layout dan drawable -->
+    <color name="md_theme_light_primaryContainer">#173832</color>
+    <color name="md_theme_light_onPrimaryContainer">#CBEFE5</color>
+    <color name="md_theme_light_secondaryContainer">#1A3B35</color>
+    <color name="md_theme_light_onSecondaryContainer">#CBEFE5</color>
+    <color name="md_theme_light_onTertiaryContainer">#D6EEF7</color>
+    <color name="md_theme_light_surface">#161F1E</color>
+    <color name="md_theme_light_surfaceVariant">#1F2B29</color>
+    <color name="md_theme_light_onSurface">#ECF2F0</color>
+    <color name="md_theme_light_outline">#324340</color>
+
+    <color name="sr_hero_forest">#14362F</color>
+    <color name="sr_hero_progress">#52C7AB</color>
+    <color name="sr_warm_sand_bg">#2B251D</color>
+    <color name="sr_warm_sand_text">#E3BE86</color>
+    <color name="sr_ticket_stroke">#3D8E7A</color>
+
+    <color name="sr_available_bg">#173832</color>
+    <color name="sr_available_green">#6AD5BA</color>
+    <color name="sr_discount_badge_bg">#B83B45</color>
+    <color name="sr_discount_red">#E57373</color>
+    <color name="sr_discount_bg">#4A2024</color>
+    <color name="sr_urgent_bg">#3A271B</color>
+    <color name="sr_urgent_amber">#E6A96B</color>
+    <color name="sr_info_bg">#162E38</color>
+    <color name="sr_info_blue">#6CC0E0</color>
+    <color name="sr_accent_on_container">#6AD5BA</color>
+    <color name="sr_muted_gray">#93A39F</color>
+    <color name="sr_divider">#263432</color>
+    <color name="sr_tgtg_dark_teal">#0F2A24</color>
+    <color name="sr_tgtg_star_green">#62CFA6</color>
+    <color name="sr_tgtg_cream">#161F1E</color>
+    <color name="sr_pill_white_bg">#1D2826</color>
+    <color name="sr_pill_white_text">#ECF2F0</color>
+</resources>
