@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/drawer_explore"
+            android:icon="@drawable/ic_store"
+            android:title="@string/explore_rescue_bag" />
+        <item
+            android:id="@+id/drawer_orders"
+            android:icon="@drawable/ic_receipt"
+            android:title="@string/tiket_klaim_saya" />
+        <item
+            android:id="@+id/drawer_impact"
+            android:icon="@drawable/ic_leaf"
+            android:title="@string/jejak_eco_impact" />
+    </group>
+    <item android:title="@string/pengaturan_informasi">
+        <menu>
+            <item
+                android:id="@+id/drawer_safety"
+                android:icon="@drawable/ic_verified"
+                android:title="@string/standar_keamanan_pangan" />
+            <item
+                android:id="@+id/drawer_server"
+                android:icon="@drawable/ic_settings"
+                android:title="@string/pengaturan_url_server_api" />
+            <item
+                android:id="@+id/drawer_logout"
+                android:icon="@drawable/ic_logout"
+                android:title="@string/keluar_akun" />
+        </menu>
+    </item>
+</menu>

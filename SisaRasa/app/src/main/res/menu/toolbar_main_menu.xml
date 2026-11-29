@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_refresh"
+        android:icon="@drawable/ic_refresh"
+        android:title="@string/refresh_data"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/action_safety"
+        android:icon="@drawable/ic_verified"
+        android:title="@string/jaminan_food_safety"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_server_url"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/pengaturan_url_server_api"
+        app:showAsAction="never" />
+</menu>
