@@ -1,4 +1,4 @@
-# SisaRasa — Surplus Food Rescue & Zero-Waste Marketplace
+# SisaRasa. Surplus Food Rescue & Zero-Waste Marketplace
 
 Aplikasi Android **SisaRasa** (*Surabaya–Sidoarjo Surplus Food Rescue*) untuk tugas akhir mata kuliah **Native Mobile Programming (1604C052)** Gasal 2026/2027.
 
